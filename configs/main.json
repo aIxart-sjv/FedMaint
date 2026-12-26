@@ -1,0 +1,25 @@
+{
+  "protocol_id": "main-v1",
+  "description": "Canonical FedMaint paired comparison protocol (3 seeds x 20 epochs / 20 Flower rounds).",
+  "evaluation_split": "validation",
+  "scenarios": [
+    "iid",
+    "noniid"
+  ],
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "epochs": 20,
+  "rounds": 20,
+  "local_epochs": 1,
+  "round_boundary_epochs": 1,
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "pos_weight": 10.0,
+  "num_cpus": 2,
+  "expected_split_version": "stratified-record-v1",
+  "expected_transform_version": "ai4i-fixed-v1",
+  "expected_split_hash": null
+}

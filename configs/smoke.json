@@ -1,0 +1,23 @@
+{
+  "protocol_id": "smoke-2r-v1",
+  "description": "Two-round smoke comparison config for testing and rehearsal only (not study evidence).",
+  "evaluation_split": "validation",
+  "scenarios": [
+    "iid",
+    "noniid"
+  ],
+  "seeds": [
+    11
+  ],
+  "epochs": 2,
+  "rounds": 2,
+  "local_epochs": 1,
+  "round_boundary_epochs": 1,
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "pos_weight": 10.0,
+  "num_cpus": 2,
+  "expected_split_version": "stratified-record-v1",
+  "expected_transform_version": "ai4i-fixed-v1",
+  "expected_split_hash": null
+}
